@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS (required for lab) -->
+    <style>
+        form {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Contact Us</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="card.html">My Card</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <form aria-label="Contact form">
+            <fieldset>
+                <legend>Your Details</legend>
+
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div>
+                    <label for="phone">Phone (optional):</label>
+                    <input type="tel" id="phone" name="phone" aria-describedby="phone-help">
+                    <span id="phone-help">Include country code if outside the UK.</span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Message</legend>
+
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>How did you hear about us?</legend>
+
+                <div>
+                    <input type="radio" id="friend" name="source" value="friend">
+                    <label for="friend">From a friend</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="search" name="source" value="search">
+                    <label for="search">Search engine</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="social" name="source" value="social">
+                    <label for="social">Social media</label>
+                </div>
+
+                <div>
+                    <input type="radio" id="other" name="source" value="other">
+                    <label for="other">Other</label>
+                </div>
+            </fieldset>
+
+            <div>
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+
+        <!-- TABLE -->
+        <section>
+            <h2>Messages Received</h2>
+
+            <table class="styled-table">
+                <caption>Messages Received from Users</caption>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Message</th>
+                        <th>Date</th>
+                        <th>Priority</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td rowspan="2">001</td>
+                        <th rowspan="2">Alice Brown</th>
+                        <td rowspan="2"><a href="mailto:alice@example.com">alice@example.com</a></td>
+                        <td>Great website!</td>
+                        <td>2026-02-10</td>
+                        <td>Low</td>
+                    </tr>
+
+                    <tr>
+                        <td>Can you add more projects?</td>
+                        <td>2026-02-11</td>
+                        <td>Medium</td>
+                    </tr>
+
+                    <tr>
+                        <td>002</td>
+                        <th>John Smith</th>
+                        <td><a href="mailto:john@example.com">john@example.com</a></td>
+                        <td>I found a bug.</td>
+                        <td>2026-02-12</td>
+                        <td>High</td>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="2">003</td>
+                        <th rowspan="2">Maria Lopez</th>
+                        <td rowspan="2"><a href="mailto:maria@example.com">maria@example.com</a></td>
+                        <td>Love the design!</td>
+                        <td>2026-02-13</td>
+                        <td>Low</td>
+                    </tr>
+
+                    <tr>
+                        <td>Looking forward to updates.</td>
+                        <td>2026-02-14</td>
+                        <td>Low</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 OldSerj. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

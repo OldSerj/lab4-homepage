@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OldSerj - Web Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Internal CSS (required) -->
+    <style>
+        .hero-title {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>OldSerj</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="card.html">My Card</a></li>
+                <li><a href="feedback.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <h2 class="hero-title" style="color: #ffffff; font-size: 3rem;">Full-Stack Developer</h2>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <!-- Personal Skills Table -->
+        <section class="skills-section">
+            <h2>Personal Skills</h2>
+            <table class="skills-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Skill</th>
+                        <th>Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th rowspan="3">Programming</th>
+                        <td>HTML/CSS</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr class="highlight-green">
+                        <td>JavaScript</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">Design</th>
+                        <td>Figma</td>
+                        <td>Intermediate</td>
+                    </tr>
+                    <tr class="highlight-red">
+                        <td>Photoshop</td>
+                        <td>Basic</td>
+                    </tr>
+                    <tr>
+                        <th rowspan="2">Other</th>
+                        <td>Git/GitHub</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>Responsive Design</td>
+                        <td>Advanced</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Portfolio Table -->
+        <section class="portfolio-section">
+            <h2>Portfolio</h2>
+            <table class="portfolio-table">
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Technologies</th>
+                        <th>Live Demo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>E-Commerce Site</td>
+                        <td>HTML, CSS, JS</td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>Weather App</td>
+                        <td>React, API</td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                    <tr>
+                        <td>Portfolio Site</td>
+                        <td>HTML, CSS, Flexbox</td>
+                        <td><a href="#">View</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 OldSerj. All rights reserved.</p>
+    </footer>
+</body>
+</html>

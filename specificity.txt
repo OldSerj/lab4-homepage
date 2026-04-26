@@ -1,0 +1,38 @@
+SPECIFICITY ANALYSIS:
+
+Paragraph A:
+- Matches only: p selector
+- Properties: color: gray, font-size: 1rem, font-family: Georgia serif, line-height: 1.4, padding: 4px 0
+
+Paragraph B: 
+- Matches: p selector + .info class selector
+- .info wins for: color: steelblue, font-size: 1.25rem, background-color: #e8f4fd, 
+  padding: 8px 14px, border-left: 5px solid steelblue, font-family: Arial sans-serif
+- p wins for: line-height: 1.4
+
+Paragraph C:
+- Matches: p selector + #warning ID selector  
+- #warning wins for ALL properties due to highest specificity (ID > class > element)
+
+Paragraph D:
+- Matches: p, .info, #warning, #warning.info
+- COLOR: #warning.info wins (most specific: ID + class = 0,0,1,1 specificity)
+- FONT-FAMILY: #warning wins ('Courier New') because #warning.info doesn't override it
+
+EXTERNAL vs INTERNAL CSS TEST:
+1. External style.css h1 rule applies first
+2. Internal <style> h1 rule OVERRIDES external due to higher cascade priority
+   (internal CSS loads after external in cascade order)
+
+
+   .
+├── card.css
+├── card.html
+├── feedback.html
+├── images
+│   └── serj.jpg
+├── index.html
+├── README.md
+├── specificity.html
+├── specificity.txt
+└── style.css
